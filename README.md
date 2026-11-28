@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-workshop.github.io/#repo-semisl_wave2_fl36)
+- [Statera Workshop Portal](https://statera-workshop.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # SemiSL_Wave2_FL36
 
 **Semi-supervised learning on FashionLetters36 - PAI-SG SemiSL Wave 2**
